@@ -1,0 +1,18 @@
+{
+  "@@locale": "en",
+  "taskManager": "Task Manager",
+  "addTask": "Add Task",
+  "delete": "Delete",
+  "completed": "Completed",
+  "pending": "Pending",
+  "location": "Location",
+  "darkMode": "Dark Mode",
+  "enterTask": "Enter Task",
+  "getLocation": "Get Location Coordinates",
+  "saveTask": "Save Task",
+  "taskDetail": "Task Detail",
+  "progressSettings": "Progress & Settings",
+  "language": "Language",
+  "emptyValidation": "Task title cannot be empty!",
+  "startApp": "Enter Application"
+}

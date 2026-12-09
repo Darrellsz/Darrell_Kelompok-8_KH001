@@ -1,0 +1,18 @@
+{
+  "@@locale": "id",
+  "taskManager": "Manajer Tugas",
+  "addTask": "Tambah Tugas",
+  "delete": "Hapus",
+  "completed": "Selesai",
+  "pending": "Tertunda",
+  "location": "Lokasi",
+  "darkMode": "Mode Gelap",
+  "enterTask": "Masukkan Judul Tugas",
+  "getLocation": "Ambil Koordinat Lokasi",
+  "saveTask": "Simpan Tugas",
+  "taskDetail": "Detail Tugas",
+  "progressSettings": "Progres & Pengaturan",
+  "language": "Bahasa",
+  "emptyValidation": "Judul tugas tidak boleh kosong!",
+  "startApp": "Masuk ke Aplikasi"
+}
